@@ -91,9 +91,9 @@ robot -d results "robot-project\tests"
 
 All 4 tests passed
 
-![alt text](robot-framework-report.png)
+![alt text](C:\Users\mully\Documents\Swaglabs_Functional_Testing\playwright-project\resources\robot-framework-report.png)
 
 VS Code Powershell demonstration:
 
-![alt text](powershell-demonstration.png)
+![alt text](C:\Users\mully\Documents\Swaglabs_Functional_Testing\playwright-project\resources\powershell-demonstration.png)
 
