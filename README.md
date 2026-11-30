@@ -11,10 +11,10 @@ https://www.saucedemo.com/
 
 # Tools used
 - Visual Studio Code (VS Code)
-- Github
+- GitHub
 - Git Bash
 - Python
-- Playwright
+- Playwright (TypeScript)
 - Robot framework
 - Selenium Library
 
@@ -61,11 +61,17 @@ Justification for automation: these scenarios cover the core purchase journey, a
 
 Folders: `tests/` (spec files), `pages/` (page objects), `test-data/` (users and products), and `playwright.config.ts`.
 
+Language: TypeScript (Playwright Test)
+
 Test files: `login.spec.ts` (TC_01, TC_05) and `inventory.spec.ts` (TC_07, TC_09).
 
 Fixed test data: user `standard_user` for all logged-in tests; TC_05 uses an empty username and password; TC_09 uses the Sauce Labs Backpack.
 
 Result: all four tests pass, also when run three times in a row with `--repeat-each=3` (12 of 12 passed).
+
+![Playwright test report](playwright-project/resources/playwright-report.png)
+
+![Repeated run, 12 of 12 passed](playwright-project/resources/playwright-repeat-run.png)
 
 How to run:
 ```bash
