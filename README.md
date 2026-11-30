@@ -95,5 +95,5 @@ All 4 tests passed
 
 VS Code Powershell demonstration:
 
-![alt text](robot-framework-report.png)
+![alt text](powershell-demonstration.png)
 
