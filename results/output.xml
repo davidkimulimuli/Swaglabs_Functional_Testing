@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5 (Python 3.14.10 on win32)" generated="2026-11-30T19:15:26.274872" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\mully\Documents\Swaglabs_Functional_Testing\robot-project\tests">
+<suite id="s1-s1" name="TC 10 Remove Product From Cart" source="C:\Users\mully\Documents\Swaglabs_Functional_Testing\robot-project\tests\TC_10 Remove Product From Cart.robot">
+<test id="s1-s1-t1" name="TC_10 Remove Product From Cart" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:26.506944" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-30T19:15:26.506707" elapsed="2.023074"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:28.531472" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:28.530577" elapsed="0.076652"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:28.607903" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:28.607623" elapsed="0.047044"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:28.655698" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:28.655303" elapsed="0.041241"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:28.697004" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:28.696796" elapsed="0.067584"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:28.764929" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<arg>class:shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:28.764689" elapsed="0.034285"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:28.814013" level="INFO">Suppressing StaleElementReferenceException from Selenium.</msg>
+<arg>id:remove-sauce-labs-backpack</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T19:15:28.799281" elapsed="0.235893"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:29.035854" level="INFO">Clicking element 'id:remove-sauce-labs-backpack'.</msg>
+<arg>id:remove-sauce-labs-backpack</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:29.035563" elapsed="0.025305"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:29.147119" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-11-30T19:15:29.061202" elapsed="0.086012"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:29.154006" level="INFO">Current page contains text 'Your Cart'.</msg>
+<arg>Your Cart</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-30T19:15:29.147753" elapsed="0.006327"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T19:15:29.154283" elapsed="2.268553"/>
+</kw>
+<doc>Verify that a user can remove a previously added product from the cart</doc>
+<status status="PASS" start="2026-11-30T19:15:26.505270" elapsed="4.918471"/>
+</test>
+<status status="PASS" start="2026-11-30T19:15:26.300960" elapsed="5.124929"/>
+</suite>
+<suite id="s1-s2" name="TC 16 Verify Checkout Button Works" source="C:\Users\mully\Documents\Swaglabs_Functional_Testing\robot-project\tests\TC_16 Verify Checkout Button Works.robot">
+<test id="s1-s2-t1" name="TC_16 Verify Checkout Button Works" line="11">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:31.434459" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-30T19:15:31.434033" elapsed="2.312208"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:33.747631" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:33.746951" elapsed="0.073779"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:33.821691" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:33.821387" elapsed="0.064750"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:33.886813" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:33.886554" elapsed="0.049314"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:33.936692" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:33.936342" elapsed="0.090719"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:34.027641" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<arg>class:shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:34.027399" elapsed="0.040411"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:34.068510" level="INFO">Clicking button 'id:checkout'.</msg>
+<arg>id:checkout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:34.068225" elapsed="0.052840"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:34.203288" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-11-30T19:15:34.121460" elapsed="0.081918"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:34.204043" level="INFO">Verifying element 'class:title' contains exact text 'Checkout: Your Information'.</msg>
+<arg>class:title</arg>
+<arg>Checkout: Your Information</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-11-30T19:15:34.203633" elapsed="0.009884"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T19:15:34.213955" elapsed="2.192928"/>
+</kw>
+<doc>Verify that the Checkout button redirects the user to the Checkout: Your Information page.</doc>
+<status status="PASS" start="2026-11-30T19:15:31.432748" elapsed="4.974416"/>
+</test>
+<status status="PASS" start="2026-11-30T19:15:31.427257" elapsed="4.980468"/>
+</suite>
+<suite id="s1-s3" name="TC 18 Required First Name Validation" source="C:\Users\mully\Documents\Swaglabs_Functional_Testing\robot-project\tests\TC_18 Required First Name Validation.robot">
+<test id="s1-s3-t1" name="TC_18 Required First Name Validation" line="13">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:36.410590" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-30T19:15:36.410445" elapsed="2.286904"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:38.697999" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:38.697695" elapsed="0.069191"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:38.767799" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:38.767391" elapsed="0.049881"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:38.817917" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:38.817729" elapsed="0.044565"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T19:15:38.862716" elapsed="0.037623"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:38.900930" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:38.900664" elapsed="0.044746"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:38.945874" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<arg>class:shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:38.945687" elapsed="0.031597"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:checkout</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T19:15:38.977535" elapsed="0.215389"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:39.193389" level="INFO">Clicking button 'id:checkout'.</msg>
+<arg>id:checkout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.193184" elapsed="0.032942"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:last-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.226482" elapsed="0.007818"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:39.234752" level="INFO">Typing text 'MULI' into text field 'id:last-name'.</msg>
+<arg>id:last-name</arg>
+<arg>${LASTNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.234550" elapsed="0.036575"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:39.272057" level="INFO">Typing text '37600' into text field 'id:postal-code'.</msg>
+<arg>id:postal-code</arg>
+<arg>${ZIPCODE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.271738" elapsed="0.035643"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:39.307905" level="INFO">Clicking button 'id:continue'.</msg>
+<arg>id:continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.307703" elapsed="0.034944"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:39.426467" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.342956" elapsed="0.083608"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:39.440547" level="INFO">Element 'css:h3[data-test='error']' contains text 'Error: First Name is required'.</msg>
+<arg>css:h3[data-test='error']</arg>
+<arg>Error: First Name is required</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.427015" elapsed="0.013614"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T19:15:39.440935" elapsed="2.192677"/>
+</kw>
+<doc>Verify that First Name is a mandatory field during checkout.</doc>
+<status status="PASS" start="2026-11-30T19:15:36.410046" elapsed="5.224368"/>
+</test>
+<status status="PASS" start="2026-11-30T19:15:36.408594" elapsed="5.227845"/>
+</suite>
+<suite id="s1-s4" name="TC 21 Verify Checkout Overview Information" source="C:\Users\mully\Documents\Swaglabs_Functional_Testing\robot-project\tests\TC_21 Verify Checkout Overview Information.robot">
+<test id="s1-s4-t1" name="TC_21 Verify Checkout Overview Information" line="15">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:41.643892" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-30T19:15:41.643582" elapsed="2.352013"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:43.996906" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:43.996374" elapsed="0.074329"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.071644" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.071333" elapsed="0.044309"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.116150" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.115946" elapsed="0.041374"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.157689" elapsed="0.035542"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.194006" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.193742" elapsed="0.053125"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.247447" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<arg>class:shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.247242" elapsed="0.034024"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:checkout</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.281507" elapsed="0.011258"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.293331" level="INFO">Clicking button 'id:checkout'.</msg>
+<arg>id:checkout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.293130" elapsed="0.032947"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:first-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.326455" elapsed="0.222680"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.550155" level="INFO">Typing text 'DAVID' into text field 'id:first-name'.</msg>
+<arg>id:first-name</arg>
+<arg>${FIRSTNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.549704" elapsed="0.043888"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.594092" level="INFO">Typing text 'MULI' into text field 'id:last-name'.</msg>
+<arg>id:last-name</arg>
+<arg>${LASTNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.593848" elapsed="0.035847"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.630237" level="INFO">Typing text '37600' into text field 'id:postal-code'.</msg>
+<arg>id:postal-code</arg>
+<arg>${ZIPCODE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.630001" elapsed="0.037206"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.667709" level="INFO">Clicking button 'id:continue'.</msg>
+<arg>id:continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.667497" elapsed="0.039117"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.792837" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.706975" elapsed="0.085958"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.799779" level="INFO">Current page contains text 'Checkout: Overview'.</msg>
+<arg>Checkout: Overview</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.793281" elapsed="0.006576"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-11-30T19:15:44.806185" level="INFO">Current page contains text 'Sauce Labs Backpack'.</msg>
+<arg>${PRODUCT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.800105" elapsed="0.006160"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T19:15:44.806610" elapsed="2.180728"/>
+</kw>
+<doc>Verify that all selected products are displayed correctly on the Checkout Overview page.</doc>
+<status status="PASS" start="2026-11-30T19:15:41.642437" elapsed="5.345773"/>
+</test>
+<status status="PASS" start="2026-11-30T19:15:41.638184" elapsed="5.351561"/>
+</suite>
+<status status="PASS" start="2026-11-30T19:15:26.275913" elapsed="20.716507"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="4" fail="0" skip="0">Tests</stat>
+<stat name="TC 10 Remove Product From Cart" id="s1-s1" pass="1" fail="0" skip="0">Tests.TC 10 Remove Product From Cart</stat>
+<stat name="TC 16 Verify Checkout Button Works" id="s1-s2" pass="1" fail="0" skip="0">Tests.TC 16 Verify Checkout Button Works</stat>
+<stat name="TC 18 Required First Name Validation" id="s1-s3" pass="1" fail="0" skip="0">Tests.TC 18 Required First Name Validation</stat>
+<stat name="TC 21 Verify Checkout Overview Information" id="s1-s4" pass="1" fail="0" skip="0">Tests.TC 21 Verify Checkout Overview Information</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

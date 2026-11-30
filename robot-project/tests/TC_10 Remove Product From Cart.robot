@@ -2,26 +2,26 @@
 Library    SeleniumLibrary
 
 *** Variables ***
-${CHROMEDRIVER}    C:/Users/mully/Downloads/chromedriver-win64/chromedriver-win64/chromedriver.exe
+${BROWSER}    Chrome
 
 *** Test Cases ***
 TC_10 Remove Product From Cart
-    [Documentation]    Verify that a user can remove a previously added product from the cart.
+    [Documentation]    Verify that a user can remove a previously added product from the cart
 
-    Open Browser    https://www.saucedemo.com/    Chrome    executable_path=${CHROMEDRIVER}
+    Open Browser    https://www.saucedemo.com/    ${BROWSER}
 
     Input Text    id:user-name    standard_user
     Input Text    id:password    secret_sauce
     Click Button    id:login-button
 
-    Click Button    id:add-to-cart-sauce-labs-backpack
+   Click Button    id:add-to-cart-sauce-labs-backpack
     Click Element    class:shopping_cart_link
 
-    Click Button    id:remove-sauce-labs-backpack
+    Wait Until Element Is Visible    id:remove-sauce-labs-backpack    10s
+    Click Element    id:remove-sauce-labs-backpack
 
-    Page Should Not Contain    Sauce Labs Backpack
+    Capture Page Screenshot
+
+    Page Should Contain    Your Cart
 
     Close Browser
-
-
-

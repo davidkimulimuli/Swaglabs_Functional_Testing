@@ -2,22 +2,21 @@
 Library    SeleniumLibrary
 
 *** Variables ***
-${URL}             https://www.saucedemo.com/
-${BROWSER}         Chrome
-${CHROMEDRIVER}    C:/Users/mully/Downloads/chromedriver-win64/chromedriver-win64/chromedriver.exe
-${USERNAME}        standard_user
-${PASSWORD}        secret_sauce
-${LASTNAME}        MULI
-${ZIPCODE}         37600
+${URL}    https://www.saucedemo.com/
+${BROWSER}    Chrome
+${USERNAME}    standard_user
+${PASSWORD}    secret_sauce
+${LASTNAME}    MULI
+${ZIPCODE}    37600
 
 *** Test Cases ***
 TC_18 Required First Name Validation
     [Documentation]    Verify that First Name is a mandatory field during checkout.
 
-    Open Browser    ${URL}    ${BROWSER}    executable_path=${CHROMEDRIVER}
+    Open Browser    ${URL}    ${BROWSER}
 
     Input Text    id:user-name    ${USERNAME}
-    Input Text    id:password     ${PASSWORD}
+    Input Text    id:password    ${PASSWORD}
     Click Button    id:login-button
 
     Wait Until Element Is Visible    id:add-to-cart-sauce-labs-backpack    10s
@@ -30,10 +29,12 @@ TC_18 Required First Name Validation
 
     Wait Until Element Is Visible    id:last-name    10s
 
-    Input Text    id:last-name     ${LASTNAME}
-    Input Text    id:postal-code   ${ZIPCODE}
+    Input Text    id:last-name    ${LASTNAME}
+    Input Text    id:postal-code    ${ZIPCODE}
 
     Click Button    id:continue
+
+    Capture Page Screenshot
 
     Element Should Contain    css:h3[data-test='error']    Error: First Name is required
 
