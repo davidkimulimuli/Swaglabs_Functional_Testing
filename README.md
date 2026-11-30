@@ -13,9 +13,8 @@ https://www.saucedemo.com/
 - Visual Studio Code (VS Code)
 - GitHub
 - Git Bash
-- Python
 - Playwright (TypeScript)
-- Robot framework
+- Robot framework (Python)
 - Selenium Library
 
 # Test Strategy
@@ -80,4 +79,12 @@ npm install
 npx playwright install chromium
 npx playwright test
 npx playwright show-report
+```
+
+# Robot Framework (David Muli)
+
+## How to run:
+Run this command inside VS Code Powershell Terminal:
+```powershell
+robot -d results "robot-project\tests"
 ```
