@@ -88,3 +88,12 @@ Run this command inside VS Code Powershell Terminal:
 ```powershell
 robot -d results "robot-project\tests"
 ```
+
+All 4 tests passed
+
+![alt text](robot-framework-report.png)
+
+VS Code Powershell demonstration:
+
+![alt text](powershell-demonstration.png)
+
